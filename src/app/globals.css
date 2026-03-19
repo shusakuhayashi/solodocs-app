@@ -127,3 +127,20 @@
     @apply font-sans;
   }
 }
+
+/* 印刷スタイル */
+@media print {
+  header, nav, .print\:hidden {
+    display: none !important;
+  }
+  .print\:shadow-none {
+    box-shadow: none !important;
+  }
+  body {
+    background: white;
+  }
+  #invoice-preview {
+    border: none;
+    padding: 0;
+  }
+}
